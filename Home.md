@@ -2,4 +2,4 @@ Welcome to the webhook wiki!
 
 Seems that the webhook works.
 
-You sure about that.
+You sure about that. Check again.
