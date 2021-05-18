@@ -4,4 +4,4 @@ Seems that the webhook works.
 
 You sure about that. Check again.
 
-Signature is it here?
+Signature is it here? Now what?
